@@ -1,0 +1,12 @@
+metric,value
+transactions received,2837229.0
+duplicate transactions removed,28091.0
+amounts missing before,316349.0
+amounts reconstructed from balances,220856.0
+amounts filled with customer median,75823.0
+amounts filled with category median,19670.0
+amounts missing after,0.0
+distinct product codes before,41.0
+distinct product codes after,8.0
+product records needing a code fix,51854.0
+product records rejected,877.0

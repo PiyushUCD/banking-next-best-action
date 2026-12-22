@@ -1,0 +1,9 @@
+product_code,product,actual_purchases,recall_at_3,predicted_purchases,predicted_revenue_eur,times_best_offer
+MG001,Mortgage,345,0.786,324.0,388720.0,8148
+IN001,Investment fund,627,0.853,606.0,157657.0,4142
+PL001,Personal loan,346,0.604,320.0,112063.0,4468
+CC001,Credit card,485,0.887,506.0,60740.0,1383
+HI001,Home insurance,341,0.874,332.0,29854.0,1225
+TI001,Travel insurance,786,0.924,773.0,23192.0,307
+SV001,Regular saver,557,0.873,541.0,21633.0,224
+JS001,Junior saver,385,0.987,410.0,10243.0,103

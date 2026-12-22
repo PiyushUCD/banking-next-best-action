@@ -1,0 +1,68 @@
+{
+  "data": {
+    "customers": 100000,
+    "transactions": 2837229,
+    "purchases": 19248,
+    "customers_who_bought": 17703
+  },
+  "model": "logistic_regression",
+  "validation_recall_at_3": {
+    "logistic_regression": 0.862051282051282,
+    "gradient_boosting": 0.8584615384615385
+  },
+  "test_recall": {
+    "raw": {
+      "recall_at_1": 0.4225206611570248,
+      "recall_at_3": 0.8274793388429752
+    },
+    "amounts_only": {
+      "recall_at_1": 0.42923553719008267,
+      "recall_at_3": 0.8372933884297521
+    },
+    "codes_only": {
+      "recall_at_1": 0.4444731404958678,
+      "recall_at_3": 0.8558884297520661
+    },
+    "clean": {
+      "recall_at_1": 0.45583677685950413,
+      "recall_at_3": 0.8613119834710744
+    },
+    "popularity_baseline": {
+      "recall_at_1": 0.2427685950413223,
+      "recall_at_3": 0.6221590909090909
+    }
+  },
+  "simulation": [
+    {
+      "contact_effect": 0.1,
+      "revenue_no_campaign": 802035.3258650785,
+      "revenue_rules": 838832.9138675369,
+      "revenue_nba": 854693.7119441499,
+      "lift": 0.01890817326597838,
+      "lift_low": 0.01831905970147567,
+      "lift_high": 0.01947701841771684,
+      "campaign_only_lift": 0.431028198792629
+    },
+    {
+      "contact_effect": 0.25,
+      "revenue_no_campaign": 802035.3258650785,
+      "revenue_rules": 894029.2958712247,
+      "revenue_nba": 933681.2910627569,
+      "lift": 0.04435200879283441,
+      "lift_low": 0.04293550215428554,
+      "lift_high": 0.04571851359951862,
+      "campaign_only_lift": 0.431028198792629
+    },
+    {
+      "contact_effect": 0.5,
+      "revenue_no_campaign": 802035.3258650785,
+      "revenue_rules": 986023.2658773708,
+      "revenue_nba": 1065327.2562604353,
+      "lift": 0.08042811273068606,
+      "lift_low": 0.07777130290007125,
+      "lift_high": 0.0829885533139572,
+      "campaign_only_lift": 0.431028198792629
+    }
+  ],
+  "recall_at_3_when_ranked_by_value": 0.7363119834710744
+}
